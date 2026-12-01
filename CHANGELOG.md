@@ -12,6 +12,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+- Improve LLVM version detection with non-rustup toolchain. ([3c46782](https://github.com/taiki-e/build-context/commit/3c46782a1a2a39ff702ba91b996c649930334d83))
+
 ## [0.1.5] - 2026-11-24
 
 - Add `RUSTC_MINOR_VERSION`, `RUSTC_NIGHTLY`, and `LLVM_MAJOR_VERSION`.
